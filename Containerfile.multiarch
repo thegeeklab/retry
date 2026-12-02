@@ -9,7 +9,7 @@ LABEL org.opencontainers.image.documentation="https://github.com/thegeeklab/retr
 
 ADD retry /usr/local/bin/retry
 
-RUN apk upgrade --no-cache libcrypto3
+RUN apk upgrade --no-cache libcrypto3 busybox
 
 USER root
 CMD []
